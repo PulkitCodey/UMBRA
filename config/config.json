@@ -1,0 +1,2 @@
+{"retention_days": 90, "max_rows": 200000, "webhook": "", "webhook_type": "ntfy", "notify_min_severity": 3, "cooldown_minutes": 30,
+ "spool_limit": 500, "retry_base_seconds": 60, "forward_file": "", "ai_url": "http://127.0.0.1:11434/api/chat", "ai_model": "llama3.2"}
